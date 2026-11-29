@@ -1,0 +1,25 @@
+# my_first_workflow: 
+#    name: my_first_workflow
+#    on: 
+#      - push
+#      - workflow_dispatch
+#    job: test
+#    runner: ubuntu-latest
+#    first_step: "Print Starting GitHub Actions"
+#    second_step: "Print Workflow completed successfully"
+
+name: My First Workflow
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: First step
+        run: echo "Starting GitHub Actions"
+
+      - name: Second step
+        run: echo "Workflow completed successfully"
